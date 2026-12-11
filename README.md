@@ -11,3 +11,9 @@
 | [python/cpython](https://github.com/python/cpython) | [#162307](https://github.com/python/cpython/pull/162307) |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | [#40302](https://github.com/go-gitea/gitea/pull/40302) |
 | [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | [#2385](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2385), [#2390](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2390), [#2411](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2411) |
+
+## Security Advisories
+
+| Project | Advisories |
+|---|---|
+| [distribution/distribution](https://github.com/distribution/distribution) | [GHSA-pww6-g7jw-m9xp](https://github.com/distribution/distribution/security/advisories/GHSA-pww6-g7jw-m9xp) |
