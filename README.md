@@ -6,10 +6,8 @@
 
 ## Open Source Contributions
 
-| Project | Contribution | PR |
-|---|---|---|
-| [python/cpython](https://github.com/python/cpython) | Reject day 0 and year 0 with a 24:00 time in `datetime.fromisoformat()` | [#162307](https://github.com/python/cpython/pull/162307) |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | Fix generic package deletion ignoring terraform state lock and latest version | [#40302](https://github.com/go-gitea/gitea/pull/40302) |
-| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Report scan-only PDFs as needs-ocr instead of indexing them empty | [#2411](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2411) |
-| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Pass chain `{previous}` output verbatim instead of as a replacement pattern | [#2390](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2390) |
-| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | Preserve `executionMode` in `toToolDefinition` so `revise_answer` runs sequentially | [#2385](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2385) |
+| Project | Pull Requests |
+|---|---|
+| [python/cpython](https://github.com/python/cpython) | [#162307](https://github.com/python/cpython/pull/162307) |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | [#40302](https://github.com/go-gitea/gitea/pull/40302) |
+| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | [#2385](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2385), [#2390](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2390), [#2411](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2411) |
