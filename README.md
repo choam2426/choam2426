@@ -10,7 +10,7 @@
 |---|---|
 | [python/cpython](https://github.com/python/cpython) | [#162307](https://github.com/python/cpython/pull/162307) |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | [#40302](https://github.com/go-gitea/gitea/pull/40302) |
-| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | [#2385](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2385), [#2390](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2390), [#2411](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2411) |
+| [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) | [#2385](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2385), [#2390](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2390), [#2411](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2411), [#2413](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2413), [#2415](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2415), [#2417](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2417), [#2419](https://github.com/Marker-Inc-Korea/AutoRAG/pull/2419) |
 
 ## Security Advisories
 
